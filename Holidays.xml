@@ -1,0 +1,550 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <soap:Body>
+        <GetListItemsResponse xmlns="http://schemas.microsoft.com/sharepoint/soap/">
+            <GetListItemsResult>
+                <listitems xmlns:s="
+uuid:BDC6E3F0-6DA3-11d1-A2A3-00AA00C14882
+"
+                           xmlns:dt="
+uuid:C2F41010-65B3-11d1-A29F-00AA00C14882
+"
+                           xmlns:rs="
+urn:schemas-microsoft-com:rowset
+"
+                           xmlns:z="
+#RowsetSchema
+">
+                    <rs:data ItemCount="6"
+                             ListItemCollectionPositionNext="Paged=Next&p_StartTimeUTC=20251111T000001Z">
+                        <z:row ows_EventDate="
+2025-05-26 00:00:00
+"
+                               ows_EndDate="
+2025-05-26 23:59:00
+"
+                               ows_Title="
+Memorial Day Federal Holiday
+"
+                               ows_fRecurrence="
+0
+"
+                               ows_Mission_x0020_Element="
+HQ
+"
+                               ows__ModerationStatus="
+0
+"
+                               ows__Level="
+1
+"
+                               ows_Directorate_x0020_or_x0020_Divis="
+HQ Staff All
+"
+                               ows_ID="
+16
+"
+                               ows_UniqueId="
+16;#{81F74DB5-DE1D-4515-A889-8C6AA2EAF098}
+"
+                               ows_owshiddenversion="
+1
+"
+                               ows_FSObjType="
+16;#0
+"
+                               ows_Created="
+2024-08-26 16:28:29
+"
+                               ows_PermMask="
+0xb008431061
+"
+                               ows_Modified="
+2024-08-26 16:28:29
+"
+                               ows_ScopeId="
+16;#{AE45F205-655A-421F-B54D-A6AE82E1469A}
+"
+                               ows_FileRef="
+16;#sites/HQ/Lists/HolidayCalendar/16_.000
+"
+                               ows_fAllDayEvent="
+1
+"
+                               ows_MetaInfo="
+16;#
+"
+                               breadcrumbInternal="
+[{"
+                               Name":"
+                               Headquarters
+                               U.S.
+                               Air
+                               Force
+                               Academy","
+                               Url":"
+                               HQ"},{"
+                               Name":"
+                               HolidayCalendar","
+                               Url":"
+                               HolidayCalendar"},{"
+                               Name":"
+                               Memorial
+                               Day
+                               Federal
+                               Holiday","
+                               Url":null}]
+                               "
+                               ContainerParentRedirectUrl="
+https://usafa0.sharepoint.com/sites/HQ/Lists/HolidayCalendar
+"
+                               ows_commentsDisabled="
+False
+"
+                               crawlprop_IsArchivedAtFileLevel="
+False
+"/>
+                            <z:row ows_EventDate="
+2025-06-19 00:00:00
+"
+                                   ows_EndDate="
+2025-06-19 23:59:00
+"
+                                   ows_Title="
+Juneteenth National Independence Day Federal Holiday
+"
+                                   ows_fRecurrence="
+0
+"
+                                   ows_Mission_x0020_Element="
+HQ
+"
+                                   ows__ModerationStatus="
+0
+"
+                                   ows__Level="
+1
+"
+                                   ows_Directorate_x0020_or_x0020_Divis="
+HQ Staff All
+"
+                                   ows_ID="
+17
+"
+                                   ows_UniqueId="
+17;#{456E6458-34E9-4A7B-9C5C-A748AD9A9DBD}
+"
+                                   ows_owshiddenversion="
+1
+"
+                                   ows_FSObjType="
+17;#0
+"
+                                   ows_Created="
+2024-08-26 16:28:49
+"
+                                   ows_PermMask="
+0xb008431061
+"
+                                   ows_Modified="
+2024-08-26 16:28:49
+"
+                                   ows_ScopeId="
+17;#{AE45F205-655A-421F-B54D-A6AE82E1469A}
+"
+                                   ows_FileRef="
+17;#sites/HQ/Lists/HolidayCalendar/17_.000
+"
+                                   ows_fAllDayEvent="
+1
+"
+                                   ows_MetaInfo="
+17;#
+"
+                                   breadcrumbInternal="
+[{"
+                                   Name":"
+                                   Headquarters
+                                   U.S.
+                                   Air
+                                   Force
+                                   Academy","
+                                   Url":"
+                                   HQ"},{"
+                                   Name":"
+                                   HolidayCalendar","
+                                   Url":"
+                                   HolidayCalendar"},{"
+                                   Name":"
+                                   Juneteenth
+                                   National
+                                   Independence
+                                   Day
+                                   Federal
+                                   Holiday","
+                                   Url":null}]
+                                   "
+                                   ContainerParentRedirectUrl="
+https://usafa0.sharepoint.com/sites/HQ/Lists/HolidayCalendar
+"
+                                   ows_commentsDisabled="
+False
+"
+                                   crawlprop_IsArchivedAtFileLevel="
+False
+"/>
+                                <z:row ows_EventDate="
+2025-07-04 00:00:00
+"
+                                       ows_EndDate="
+2025-07-04 23:59:00
+"
+                                       ows_Title="
+Independence Day Federal Holiday
+"
+                                       ows_fRecurrence="
+0
+"
+                                       ows_Mission_x0020_Element="
+HQ
+"
+                                       ows__ModerationStatus="
+0
+"
+                                       ows__Level="
+1
+"
+                                       ows_Directorate_x0020_or_x0020_Divis="
+HQ Staff All
+"
+                                       ows_ID="
+18
+"
+                                       ows_UniqueId="
+18;#{4CDCD96E-F847-4763-80C4-158F0C7835AA}
+"
+                                       ows_owshiddenversion="
+1
+"
+                                       ows_FSObjType="
+18;#0
+"
+                                       ows_Created="
+2024-08-26 16:29:10
+"
+                                       ows_PermMask="
+0xb008431061
+"
+                                       ows_Modified="
+2024-08-26 16:29:10
+"
+                                       ows_ScopeId="
+18;#{AE45F205-655A-421F-B54D-A6AE82E1469A}
+"
+                                       ows_FileRef="
+18;#sites/HQ/Lists/HolidayCalendar/18_.000
+"
+                                       ows_fAllDayEvent="
+1
+"
+                                       ows_MetaInfo="
+18;#
+"
+                                       breadcrumbInternal="
+[{"
+                                       Name":"
+                                       Headquarters
+                                       U.S.
+                                       Air
+                                       Force
+                                       Academy","
+                                       Url":"
+                                       HQ"},{"
+                                       Name":"
+                                       HolidayCalendar","
+                                       Url":"
+                                       HolidayCalendar"},{"
+                                       Name":"
+                                       Independence
+                                       Day
+                                       Federal
+                                       Holiday","
+                                       Url":null}]
+                                       "
+                                       ContainerParentRedirectUrl="
+https://usafa0.sharepoint.com/sites/HQ/Lists/HolidayCalendar
+"
+                                       ows_commentsDisabled="
+False
+"
+                                       crawlprop_IsArchivedAtFileLevel="
+False
+"/>
+                                    <z:row ows_EventDate="
+2025-09-01 00:00:00
+"
+                                           ows_EndDate="
+2025-09-01 23:59:00
+"
+                                           ows_Title="
+Labor Day Federal Holiday
+"
+                                           ows_fRecurrence="
+0
+"
+                                           ows_Mission_x0020_Element="
+HQ
+"
+                                           ows__ModerationStatus="
+0
+"
+                                           ows__Level="
+1
+"
+                                           ows_Directorate_x0020_or_x0020_Divis="
+HQ Staff All
+"
+                                           ows_ID="
+19
+"
+                                           ows_UniqueId="
+19;#{B5AE304F-6796-4D4C-BA3B-B466840F2112}
+"
+                                           ows_owshiddenversion="
+1
+"
+                                           ows_FSObjType="
+19;#0
+"
+                                           ows_Created="
+2024-08-26 16:29:27
+"
+                                           ows_PermMask="
+0xb008431061
+"
+                                           ows_Modified="
+2024-08-26 16:29:27
+"
+                                           ows_ScopeId="
+19;#{AE45F205-655A-421F-B54D-A6AE82E1469A}
+"
+                                           ows_FileRef="
+19;#sites/HQ/Lists/HolidayCalendar/19_.000
+"
+                                           ows_fAllDayEvent="
+1
+"
+                                           ows_MetaInfo="
+19;#
+"
+                                           breadcrumbInternal="
+[{"
+                                           Name":"
+                                           Headquarters
+                                           U.S.
+                                           Air
+                                           Force
+                                           Academy","
+                                           Url":"
+                                           HQ"},{"
+                                           Name":"
+                                           HolidayCalendar","
+                                           Url":"
+                                           HolidayCalendar"},{"
+                                           Name":"
+                                           Labor
+                                           Day
+                                           Federal
+                                           Holiday","
+                                           Url":null}]
+                                           "
+                                           ContainerParentRedirectUrl="
+https://usafa0.sharepoint.com/sites/HQ/Lists/HolidayCalendar
+"
+                                           ows_commentsDisabled="
+False
+"
+                                           crawlprop_IsArchivedAtFileLevel="
+False
+"/>
+                                        <z:row ows_EventDate="
+2025-10-13 00:00:00
+"
+                                               ows_EndDate="
+2025-10-13 23:59:00
+"
+                                               ows_Title="
+Columbus Day Federal Holiday
+"
+                                               ows_fRecurrence="
+0
+"
+                                               ows_Mission_x0020_Element="
+HQ
+"
+                                               ows__ModerationStatus="
+0
+"
+                                               ows__Level="
+1
+"
+                                               ows_Directorate_x0020_or_x0020_Divis="
+HQ Staff All
+"
+                                               ows_ID="
+20
+"
+                                               ows_UniqueId="
+20;#{DBBE7BDD-081F-4EAB-B157-B6FA321CF492}
+"
+                                               ows_owshiddenversion="
+1
+"
+                                               ows_FSObjType="
+20;#0
+"
+                                               ows_Created="
+2024-08-26 16:29:46
+"
+                                               ows_PermMask="
+0xb008431061
+"
+                                               ows_Modified="
+2024-08-26 16:29:46
+"
+                                               ows_ScopeId="
+20;#{AE45F205-655A-421F-B54D-A6AE82E1469A}
+"
+                                               ows_FileRef="
+20;#sites/HQ/Lists/HolidayCalendar/20_.000
+"
+                                               ows_fAllDayEvent="
+1
+"
+                                               ows_MetaInfo="
+20;#
+"
+                                               breadcrumbInternal="
+[{"
+                                               Name":"
+                                               Headquarters
+                                               U.S.
+                                               Air
+                                               Force
+                                               Academy","
+                                               Url":"
+                                               HQ"},{"
+                                               Name":"
+                                               HolidayCalendar","
+                                               Url":"
+                                               HolidayCalendar"},{"
+                                               Name":"
+                                               Columbus
+                                               Day
+                                               Federal
+                                               Holiday","
+                                               Url":null}]
+                                               "
+                                               ContainerParentRedirectUrl="
+https://usafa0.sharepoint.com/sites/HQ/Lists/HolidayCalendar
+"
+                                               ows_commentsDisabled="
+False
+"
+                                               crawlprop_IsArchivedAtFileLevel="
+False
+"/>
+                                            <z:row ows_EventDate="
+2025-11-11 00:00:00
+"
+                                                   ows_EndDate="
+2025-11-11 23:59:00
+"
+                                                   ows_Title="
+Veterans Day Federal Holiday
+"
+                                                   ows_fRecurrence="
+0
+"
+                                                   ows_Mission_x0020_Element="
+HQ
+"
+                                                   ows__ModerationStatus="
+0
+"
+                                                   ows__Level="
+1
+"
+                                                   ows_Directorate_x0020_or_x0020_Divis="
+HQ Staff All
+"
+                                                   ows_ID="
+21
+"
+                                                   ows_UniqueId="
+21;#{144DBD66-D51D-4888-9091-EAD8D7CDF1A9}
+"
+                                                   ows_owshiddenversion="
+1
+"
+                                                   ows_FSObjType="
+21;#0
+"
+                                                   ows_Created="
+2024-08-26 16:30:03
+"
+                                                   ows_PermMask="
+0xb008431061
+"
+                                                   ows_Modified="
+2024-08-26 16:30:03
+"
+                                                   ows_ScopeId="
+21;#{AE45F205-655A-421F-B54D-A6AE82E1469A}
+"
+                                                   ows_FileRef="
+21;#sites/HQ/Lists/HolidayCalendar/21_.000
+"
+                                                   ows_fAllDayEvent="
+1
+"
+                                                   ows_MetaInfo="
+21;#
+"
+                                                   breadcrumbInternal="
+[{"
+                                                   Name":"
+                                                   Headquarters
+                                                   U.S.
+                                                   Air
+                                                   Force
+                                                   Academy","
+                                                   Url":"
+                                                   HQ"},{"
+                                                   Name":"
+                                                   HolidayCalendar","
+                                                   Url":"
+                                                   HolidayCalendar"},{"
+                                                   Name":"
+                                                   Veterans
+                                                   Day
+                                                   Federal
+                                                   Holiday","
+                                                   Url":null}]
+                                                   "
+                                                   ContainerParentRedirectUrl="
+https://usafa0.sharepoint.com/sites/HQ/Lists/HolidayCalendar
+"
+                                                   ows_commentsDisabled="
+False
+"
+                                                   crawlprop_IsArchivedAtFileLevel="
+False
+"/>
+                                            </rs:data>
+                                        </listitems>
+                                    </GetListItemsResult>
+                                </GetListItemsResponse>
+                            </soap:Body>
+                        </soap:Envelope>
